@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets (is app ko zarurat nahi, par safety ke liye)
+.streamlit/secrets.toml
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
